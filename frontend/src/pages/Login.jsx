@@ -16,7 +16,7 @@ const Login = () => {
     setError('');
     try {
       if (isRegistering) {
-        await axios.post('http://localhost:5000/api/auth/register', { email, password });
+        await axios.post('/api/auth/register', { email, password });
         setIsRegistering(false);
         alert('Registration successful! Please login.');
       } else {
